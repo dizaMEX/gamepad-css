@@ -1,4 +1,66 @@
+/* PXN P5 8K - BLACK EDITION */
+
 .controller.edit {
     opacity: 1 !important;
-    background: black !important;
+    filter: grayscale(1) brightness(0.72) contrast(1.15) !important;
+}
+
+/* Cuerpo */
+.controller.edit .base,
+.controller.edit .body {
+    background: #111 !important;
+}
+
+/* ABXY */
+.controller.edit .button {
+    background: #1c1c1c !important;
+    color: #e8e8e8 !important;
+    border-color: #3d3d3d !important;
+    box-shadow:
+        inset 0 -4px 7px rgba(0,0,0,.65),
+        0 2px 4px rgba(0,0,0,.4) !important;
+}
+
+/* D-Pad */
+.controller.edit .dpad,
+.controller.edit .dpad * {
+    background-color: #171717 !important;
+    border-color: #333 !important;
+}
+
+/* Sticks */
+.controller.edit .stick {
+    background: #111 !important;
+    border-color: #333 !important;
+}
+
+/* Bumpers */
+.controller.edit .bumper {
+    background: #161616 !important;
+    border-color: #333 !important;
+}
+
+/* Triggers */
+.controller.edit .trigger {
+    background: #161616 !important;
+    border-color: #333 !important;
+}
+
+/* Botones centrales */
+.controller.edit .start,
+.controller.edit .back,
+.controller.edit .guide {
+    background: #181818 !important;
+    color: #ddd !important;
+    border-color: #333 !important;
+}
+
+/* Botón presionado */
+.controller.edit .pressed {
+    filter: brightness(1.7) !important;
+}
+
+/* Mantenerlo visible */
+.controller.edit {
+    opacity: 1 !important;
 }
