@@ -1,59 +1,58 @@
-/* PXN P5 8K - BLACK */
+/* PXN P5 8K - BLACK EDITION */
 
 .controller.edit {
     opacity: 1 !important;
     filter: none !important;
 }
 
-/* Cuerpo */
+/* Cuerpo del control */
 .controller.edit .base,
 .controller.edit .body {
-    background: #111 !important;
-    border-color: #292929 !important;
+    background: #151515 !important;
 }
 
-/* Botones ABXY */
+/* ABXY */
 .controller.edit .button {
-    background: #222 !important;
-    color: #eee !important;
-    border-color: #444 !important;
+    background: #333333 !important;
+    color: #ffffff !important;
+    filter: none !important;
 }
 
-/* D-Pad */
+/* D-PAD */
 .controller.edit .dpad,
 .controller.edit .dpad * {
-    background: #191919 !important;
-    border-color: #383838 !important;
+    background-color: #252525 !important;
+    filter: none !important;
 }
 
 /* Sticks */
 .controller.edit .stick {
-    background: #151515 !important;
-    border-color: #3a3a3a !important;
+    background: #303030 !important;
+    filter: none !important;
 }
 
-/* L1 / R1 */
+/* L1/R1 */
 .controller.edit .bumper {
-    background: #181818 !important;
-    border-color: #383838 !important;
+    background: #292929 !important;
+    filter: none !important;
 }
 
-/* L2 / R2 */
+/* L2/R2 */
 .controller.edit .trigger {
-    background: #181818 !important;
-    border-color: #383838 !important;
+    background: #292929 !important;
+    filter: none !important;
 }
 
 /* Botones centrales */
 .controller.edit .start,
 .controller.edit .back,
 .controller.edit .guide {
-    background: #202020 !important;
-    color: #ddd !important;
-    border-color: #3a3a3a !important;
+    background: #303030 !important;
+    color: #ffffff !important;
+    filter: none !important;
 }
 
-/* Presionado */
+/* Botón presionado */
 .controller.edit .pressed {
-    filter: brightness(1.8) !important;
+    filter: brightness(1.6) !important;
 }
